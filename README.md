@@ -29,7 +29,7 @@ In this dataset, lower stress levels (blue points) are generally associated with
 
 ### Figure 2. Average quality of sleep by stress level
 
-![figure2.png(figure2.png)
+![figure2.png](figure2.png)
 
 The average sleep quality decreases noticeably as the stress level increases.
 
