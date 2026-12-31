@@ -80,5 +80,5 @@ The submitted notebook is available here:
 > Make sure the Google Drive sharing setting is **Anyone with the link → Viewer** so the notebook can be opened by your instructor.
 
 ## Project Demonstration Video
-
+[Watch Project Demonstration Video](https://drive.google.com/file/d/1Wg-rre9w2HWtu-Xg_ldRBV6JV3uCR-jJ/view?usp=drivesdk)
 The screen recording demonstrating the GitHub README, Colab notebook, two figures, and code explanation is uploaded at: `video/project_demo.mp4`
