@@ -23,13 +23,13 @@ This project uses the **Sleep Health and Lifestyle Dataset** from Kaggle (`Sleep
 
 ### Figure 1. Daily steps and quality of sleep
 
-![first_chart.png]
+![first_chart.png](first_chart.png)
 
 In this dataset, lower stress levels (blue points) are generally associated with higher sleep quality (around 7–9), while higher stress levels (orange/red points) tend to show lower sleep quality even with similar daily step counts.
 
 ### Figure 2. Average quality of sleep by stress level
 
-![figure2.png]
+![figure2.png(figure2.png)
 
 The average sleep quality decreases noticeably as the stress level increases.
 
